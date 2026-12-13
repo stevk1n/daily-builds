@@ -1,0 +1,15 @@
+{
+  "start": "arrival",
+  "nodes": {
+    "arrival": [
+      "ask_about_key",
+      "leave"
+    ],
+    "ask_about_key": [
+      "arrival",
+      "open_gate"
+    ],
+    "open_gate": [],
+    "leave": []
+  }
+}

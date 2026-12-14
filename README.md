@@ -6,3 +6,4 @@ Small, standalone projects built with AI. Each project lives under `projects/` w
 - [Query Quest](projects/2026-12-11-query-quest): Practise SQLite on fictional game playtest data.
 - [Route Sketch](projects/2026-12-12-route-sketch): Find and visualise the cheapest route on a text tile map.
 - [Dialogue Lint](projects/2026-12-13-dialogue-lint): Check branching game dialogue for broken links and softlocks.
+- [Frame Budget](projects/2026-12-14-frame-budget): Find slow stretches in a frame-time CSV.

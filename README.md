@@ -7,3 +7,4 @@ Small, standalone projects built with AI. Each project lives under `projects/` w
 - [Route Sketch](projects/2026-12-12-route-sketch): Find and visualise the cheapest route on a text tile map.
 - [Dialogue Lint](projects/2026-12-13-dialogue-lint): Check branching game dialogue for broken links and softlocks.
 - [Frame Budget](projects/2026-12-14-frame-budget): Find slow stretches in a frame-time CSV.
+- [Locale Lens](projects/2026-12-15-locale-lens): Check game translations for missing strings and mismatched placeholders.

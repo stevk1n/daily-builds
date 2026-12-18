@@ -10,3 +10,4 @@ Small, standalone projects built with AI. Each project lives under `projects/` w
 - [Locale Lens](projects/2026-12-15-locale-lens): Check game translations for missing strings and mismatched placeholders.
 - [Caption Check](projects/2026-12-16-caption-check): Catch subtitle overlaps and hard-to-read captions in SRT files.
 - [Save Diff](projects/2026-12-17-save-diff): Compare two JSON game saves without changing either file.
+- [Pixel Fit](projects/2026-12-18-pixel-fit): Calculate whole-number scaling and borders for pixel-art games.

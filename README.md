@@ -12,3 +12,4 @@ Small, standalone projects built with AI. Each project lives under `projects/` w
 - [Save Diff](projects/2026-12-17-save-diff): Compare two JSON game saves without changing either file.
 - [Pixel Fit](projects/2026-12-18-pixel-fit): Calculate whole-number scaling and borders for pixel-art games.
 - [Loot Odds](projects/2026-12-19-loot-odds): Calculate drop chances and dry streaks from weighted loot tables.
+- [Wave Peek](projects/2026-12-20-wave-peek): Check duration and peak levels in 16-bit WAV sounds.

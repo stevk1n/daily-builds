@@ -13,3 +13,4 @@ Small, standalone projects built with AI. Each project lives under `projects/` w
 - [Pixel Fit](projects/2026-12-18-pixel-fit): Calculate whole-number scaling and borders for pixel-art games.
 - [Loot Odds](projects/2026-12-19-loot-odds): Calculate drop chances and dry streaks from weighted loot tables.
 - [Wave Peek](projects/2026-12-20-wave-peek): Check duration and peak levels in 16-bit WAV sounds.
+- [Room Census](projects/2026-12-21-c-room-census): Find disconnected rooms and isolated tiles in a text map.

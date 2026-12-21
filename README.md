@@ -16,3 +16,4 @@ Small, standalone projects built with AI. Each project lives under `projects/` w
 - [Room Census](projects/2026-12-21-c-room-census): Find disconnected rooms and isolated tiles in a text map.
 - [Split Ledger](projects/2026-12-21-go-split-ledger): Compare speedrun checkpoints to find where time was gained or lost.
 - [Beat Grid](projects/2026-12-21-js-beat-grid): Convert a song tempo into frame and time markers for edits.
+- [Release Slice](projects/2026-12-21-rb-release-slice): Extract one version’s notes from a Markdown changelog.

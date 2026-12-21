@@ -18,3 +18,4 @@ Small, standalone projects built with AI. Each project lives under `projects/` w
 - [Beat Grid](projects/2026-12-21-js-beat-grid): Convert a song tempo into frame and time markers for edits.
 - [Release Slice](projects/2026-12-21-rb-release-slice): Extract one version’s notes from a Markdown changelog.
 - [HUD Bounds](projects/2026-12-21-cpp-hud-bounds): Find widgets that overlap or go off-screen at a chosen resolution.
+- [Chunk Footprint](projects/2026-12-21-java-chunk-footprint): Work out which Minecraft chunks and region slots a build spans.
